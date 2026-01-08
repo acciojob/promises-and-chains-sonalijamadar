@@ -1,7 +1,7 @@
 //your JS code here. If required.
 const form = document.getElementById("form");
 const userName = document.getElementById("name");
-Const userAge = document.getElementById("age");
+const userAge = document.getElementById("age");
 
 form.addEventListener("submit" , function(e){
 	e.preventDefault();
