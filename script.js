@@ -13,7 +13,7 @@ form.addEventListener("submit" , function(e){
 		alert("Please enter valid details.");
 		return;
 	}
-	const Person = new Promise ((resolve, reject) => {
+	const personPromise = new Promise ((resolve, reject) => {
 		setTimeout(() => {
 			if(Number(age) > 18){
 				resolve(name);
@@ -23,7 +23,7 @@ form.addEventListener("submit" , function(e){
 			}
 		}, 4000);
 	});
-	Person.then((name) => {
+	personPromise.then((name) => {
 		alert(`Welcome, ${name}. You can vote.`);
 	})
 	.catch((name) => {
